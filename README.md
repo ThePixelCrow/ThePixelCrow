@@ -98,7 +98,7 @@ Minhas tecnologias são divididas entre as que uso ativamente em projetos e as q
 <h2 align="center">🚀 &nbsp;Minhas Estatísticas do GitHub</h2>
 
 <p align="center">
-  <img src="https://stats-victor.vercel.app/api?username=VictorPrazeres&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de Victor Prazeres"/>
+  <img src="[https://stats-victor.vercel.app/api?username=VictorPrazeres&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br](https://github-readme-stats.vercel.app/api?username=ThePixelCrow)" alt="Estatísticas do GitHub de Victor Prazeres"/>
 </p>
 
 ---
