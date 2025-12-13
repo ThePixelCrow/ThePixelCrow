@@ -47,7 +47,7 @@ Este GitHub é um reflexo da minha jornada, desde experimentos da faculdade de J
 </ul>
 <br>
 <p>
-Se você quiser se conectar, colaborar ou tiver alguma dúvida, sinta-se à vontade para <a href="">me enviar um e-mail</a> ou me encontrar no <a href="https://www.linkedin.com/in//">LinkedIn</a>. Estou sempre aberto a boas conversas e oportunidades interessantes.
+Se você quiser se conectar, colaborar ou tiver alguma dúvida, sinta-se à vontade para <a href="vini-master@outlook.com">me enviar um e-mail</a> ou me encontrar no <a href="https://www.linkedin.com/in/marcos-ramos-362695211/?trk=opento_sprofile_topcard">LinkedIn</a>. Estou sempre aberto a boas conversas e oportunidades interessantes.
 </p>
 
 ---
