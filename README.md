@@ -41,7 +41,7 @@ Este GitHub é um reflexo da minha jornada, desde experimentos da faculdade de J
 </p>
 <ul>
   <li>Projetos de estudo e protótipos.</li>
-  <li>Minha evolução no desenvolvimento de jogos (principalmente com <strong>Godot</strong>).</li>
+  <li>Minha evolução no desenvolvimento de jogos. </li>
   <li>Protótipos e projetos (open-source) da <strong><a href="http://www.pixelaprazo.com.br">Pixel-a-Prazo</a></strong>.</li>
   <li>Explorações em novas tecnologias e boas práticas de código Full Stack.</li>
 </ul>
