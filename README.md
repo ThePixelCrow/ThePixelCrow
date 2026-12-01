@@ -26,7 +26,7 @@ Desde então, sigo dedicado a aprender e aprimorar minhas habilidades, conectand
 <h2> 🚀 &nbsp;Co-Fundador da <a href="http://www.nonabits.com.br">Nonabits</a> </h2>
 
 <p>
-Uma das minhas maiores paixões é construir. Por isso, fundei a <strong><a href="http://www.nonabits.com.br">Pixel-a-Prazo</a></strong>, um estúdio de desenvolvimento com o objetivo de transformar ideias em realidade digital.
+Uma das minhas maiores paixões é construir. Por isso, fundei a <strong><a href="http://www.nonabits.com.br">Nonabits</a></strong>, um estúdio de desenvolvimento com o objetivo de transformar ideias em realidade digital.
 </p>
 <p>
 Nosso foco é pegar conceitos inovadores e transformá-los em soluções funcionais e impactantes, seja um jogo, um aplicativo ou um sistema web. É onde eu aplico minha paixão por desenvolvimento para criar produtos únicos.
@@ -42,7 +42,7 @@ Este GitHub é um reflexo da minha jornada, desde experimentos da faculdade de J
 <ul>
   <li>Projetos de estudo e protótipos.</li>
   <li>Minha evolução no desenvolvimento de jogos. </li>
-  <li>Protótipos e projetos (open-source) da <strong><a href="http://www.nonabits.com.br">Pixel-a-Prazo</a></strong>.</li>
+  <li>Protótipos e projetos (open-source) da <strong><a href="http://www.nonabits.com.br">Nonabits</a></strong>.</li>
   <li>Explorações em novas tecnologias e boas práticas de código Full Stack.</li>
 </ul>
 <br>
