@@ -23,7 +23,7 @@ Desde então, sigo dedicado a aprender e aprimorar minhas habilidades, conectand
 
 ---
 
-<h2> 🚀 &nbsp;Co-Fundador da <a href="http://www.nonabits.com.br">Pixel-a-Prazo</a> </h2>
+<h2> 🚀 &nbsp;Co-Fundador da <a href="http://www.nonabits.com.br">Nonabits</a> </h2>
 
 <p>
 Uma das minhas maiores paixões é construir. Por isso, fundei a <strong><a href="http://www.nonabits.com.br">Pixel-a-Prazo</a></strong>, um estúdio de desenvolvimento com o objetivo de transformar ideias em realidade digital.
