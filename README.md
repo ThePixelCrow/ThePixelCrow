@@ -1,10 +1,10 @@
 <h1>👋 &nbsp;Olá, eu sou Marcos Ramos!</h1>
-<h3 align="center">Desenvolvedor Full Stack/Game Dev & Co-Fundador da <a href="http://www.pixelaprazo.com.br">Pixel-a-Prazo</a></h3>
+<h3 align="center">Desenvolvedor Full Stack/Game Dev & Co-Fundador da <a href="http://www.nonabitd.com.br">nonabits</a></h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/dev-vprazeres/"><img src="https://img.shields.io/badge/-Meu%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="http://www.pixelaprazo.com.br"><img src="https://img.shields.io/badge/-Pixel%20a%20Prazo-E4405F?style=flat-square&logo=website&logoColor=white" alt="Pixel-a-Prazo"/></a>
-<a href="mailto:dev.vprazeres@gmail.com"><img src="https://img.shields.io/badge/-Me%20Envie%20uma%20Mensagem-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
+<a href="https://LINKEDIN"><img src="https://img.shields.io/badge/-Meu%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="http://www.nonabits.com.br"><img src="https://img.shields.io/badge/-Pixel%20a%20Prazo-E4405F?style=flat-square&logo=website&logoColor=white" alt="Nonabits"/></a>
+<a href="mailto: maharagameplay@gmail.com"><img src="https://img.shields.io/badge/-Me%20Envie%20uma%20Mensagem-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -23,10 +23,10 @@ Desde então, sigo dedicado a aprender e aprimorar minhas habilidades, conectand
 
 ---
 
-<h2> 🚀 &nbsp;Co-Fundador da <a href="http://www.pixelaprazo.com.br">Pixel-a-Prazo</a> </h2>
+<h2> 🚀 &nbsp;Co-Fundador da <a href="http://www.nonabits.com.br">Pixel-a-Prazo</a> </h2>
 
 <p>
-Uma das minhas maiores paixões é construir. Por isso, fundei a <strong><a href="http://www.pixelaprazo.com.br">Pixel-a-Prazo</a></strong>, um estúdio de desenvolvimento com o objetivo de transformar ideias em realidade digital.
+Uma das minhas maiores paixões é construir. Por isso, fundei a <strong><a href="http://www.nonabits.com.br">Pixel-a-Prazo</a></strong>, um estúdio de desenvolvimento com o objetivo de transformar ideias em realidade digital.
 </p>
 <p>
 Nosso foco é pegar conceitos inovadores e transformá-los em soluções funcionais e impactantes, seja um jogo, um aplicativo ou um sistema web. É onde eu aplico minha paixão por desenvolvimento para criar produtos únicos.
@@ -42,12 +42,12 @@ Este GitHub é um reflexo da minha jornada, desde experimentos da faculdade de J
 <ul>
   <li>Projetos de estudo e protótipos.</li>
   <li>Minha evolução no desenvolvimento de jogos. </li>
-  <li>Protótipos e projetos (open-source) da <strong><a href="http://www.pixelaprazo.com.br">Pixel-a-Prazo</a></strong>.</li>
+  <li>Protótipos e projetos (open-source) da <strong><a href="http://www.nonabits.com.br">Pixel-a-Prazo</a></strong>.</li>
   <li>Explorações em novas tecnologias e boas práticas de código Full Stack.</li>
 </ul>
 <br>
 <p>
-Se você quiser se conectar, colaborar ou tiver alguma dúvida, sinta-se à vontade para <a href="vini-master@outlook.com">me enviar um e-mail</a> ou me encontrar no <a href="https://www.linkedin.com/in/marcos-ramos-362695211/?trk=opento_sprofile_topcard">LinkedIn</a>. Estou sempre aberto a boas conversas e oportunidades interessantes.
+Se você quiser se conectar, colaborar ou tiver alguma dúvida, sinta-se à vontade para <a href="maharagameplay@gmail.com">me enviar um e-mail</a> ou me encontrar no <a href="https://www.linkedin.com/in/marcos-ramos-362695211/?trk=opento_sprofile_topcard">LinkedIn</a>. Estou sempre aberto a boas conversas e oportunidades interessantes.
 </p>
 
 ---
