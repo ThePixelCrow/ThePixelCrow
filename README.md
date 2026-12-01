@@ -1,5 +1,5 @@
 <h1>👋 &nbsp;Olá, eu sou Marcos Ramos!</h1>
-<h3 align="center">Desenvolvedor Full Stack/Game Dev & Co-Fundador da <a href="http://www.nonabitd.com.br">nonabits</a></h3>
+<h3 align="center">Desenvolvedor Full Stack/Game Dev & Co-Fundador da <a href="http://www.nonabitd.com.br">Nonabits</a></h3>
 
 <p align="center">
 <a href="https://LINKEDIN"><img src="https://img.shields.io/badge/-Meu%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
